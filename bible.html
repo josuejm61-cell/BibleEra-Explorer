@@ -1,58 +1,59 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read the Bible by book and chapter on BibleEra Explorer.">
+  <meta name="theme-color" content="#10293b">
   <title>Read the Bible | BibleEra Explorer</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>📖</text></svg>">
+  <script src="bible.js" defer></script>
 </head>
 <body>
-
-  <header>
-    <h1>📖 BibleEra Explorer</h1>
-    <p>Journey Through Biblical History</p>
-  </header>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="index.html#timeline">Timeline</a>
-    <a href="bible.html">Read Bible</a>
-  </nav>
-
-  <main class="bible-reader">
-    <h2>Read the Bible</h2>
-    <p>Choose a Bible book, chapter, and translation.</p>
-
-    <div class="bible-controls">
-      <select id="translation">
-        <option value="web">World English Bible</option>
-        <option value="kjv">King James Version</option>
-        <option value="rvr1960">Reina-Valera 1960</option>
-      </select>
-
-      <select id="book">
-        <option value="Genesis">Genesis</option>
-        <option value="Exodus">Exodus</option>
-        <option value="Psalms">Psalms</option>
-        <option value="Matthew">Matthew</option>
-        <option value="Mark">Mark</option>
-        <option value="Luke">Luke</option>
-        <option value="John">John</option>
-        <option value="Romans">Romans</option>
-        <option value="Revelation">Revelation</option>
-      </select>
-
-      <select id="chapter"></select>
-
-      <button id="readButton">Read Chapter</button>
+  <a class="skip-link" href="#bible-content">Skip to Bible text</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> BibleEra<span> Explorer</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#timeline">Timeline</a>
+        <a href="index.html#about">About</a>
+        <a href="bible.html" aria-current="page">📖 Read Bible</a>
+      </nav>
     </div>
-
-    <section id="bible-content" aria-live="polite">
-      <p>Select a book and chapter to begin reading.</p>
+  </header>
+  <main>
+    <section class="reader-heading">
+      <div class="container"><p class="eyebrow">BIBLEERA EXPLORER</p><h1>Read the Bible</h1>
+      <p>Choose a book, chapter, and translation. English chapters load online; Reina-Valera 1960 opens on Bible Gateway.</p></div>
+    </section>
+    <section class="container bible-reader" aria-label="Bible reading controls">
+      <div class="bible-controls">
+        <label>Translation
+          <select id="translation">
+            <option value="web">World English Bible (WEB)</option>
+            <option value="kjv">King James Version (KJV)</option>
+            <option value="rvr1960">Reina-Valera 1960 (Español, external)</option>
+          </select>
+        </label>
+        <label>Book
+          <select id="book"></select>
+        </label>
+        <label>Chapter
+          <select id="chapter"></select>
+        </label>
+        <button id="readButton" type="button">Read chapter</button>
+      </div>
+      <div class="reader-pager" aria-label="Chapter navigation">
+        <button id="previous-chapter" type="button">← Previous chapter</button>
+        <button id="next-chapter" type="button">Next chapter →</button>
+      </div>
+      <section id="bible-content" aria-live="polite" aria-busy="false" tabindex="-1">
+        <p>Select a book and chapter, then choose Read chapter.</p>
+      </section>
+      <p class="story-tip">English chapters are fetched from bible-api.com and need an internet connection. Reina-Valera 1960 opens on Bible Gateway.</p>
     </section>
   </main>
-
-  <script src="bible.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><span class="logo">✦ BibleEra<span> Explorer</span></span><span>Journey Through Biblical History</span><span>Student capstone project</span></div></footer>
 </body>
 </html>
