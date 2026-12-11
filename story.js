@@ -17,6 +17,13 @@ if (!selected) {
   el('story-description').textContent = selected.description;
   el('story-people').textContent = selected.people;
   el('story-scripture').textContent = selected.scripture;
+  const firstReference = selected.scripture.split(';')[0].trim();
+  const referenceMatch = firstReference.match(/^(.*?)\s+(\d+)/);
+  const readLink = el('read-passage-link');
+  if (referenceMatch) {
+    const query = new URLSearchParams({book: referenceMatch[1], chapter: referenceMatch[2]});
+    readLink.href = 'bible.html?' + query.toString();
+  }
   el('story-icon').textContent = icons[selected.id] || '✦';
   const current = events.indexOf(selected);
   const prev = events[current - 1], next = events[current + 1];
