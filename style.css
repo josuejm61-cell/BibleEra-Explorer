@@ -81,3 +81,26 @@
     padding: 18px;
   }
 }
+
+/* Final polish: consistent Bible reader and responsive navigation */
+.nav-bar nav a[aria-current="page"]{color:var(--gold);font-weight:700}
+.reader-heading{background:linear-gradient(120deg,#10293b,#245165);color:white;padding:58px 0 46px}
+.reader-heading h1{font:normal clamp(2.6rem,5vw,4.2rem) Georgia,serif;margin:0 0 12px}
+.reader-heading p:last-child{max-width:670px;color:#d9e6e9}
+.bible-reader{width:min(980px,calc(100% - 30px));margin:30px auto 65px;padding:0}
+.bible-controls{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,.55fr) auto;align-items:end;gap:12px;background:#fff;border:1px solid var(--border);border-radius:13px;padding:20px;box-shadow:var(--shadow)}
+.bible-controls label{display:flex;flex-direction:column;gap:7px;font-size:.83rem;font-weight:700;color:var(--navy);min-width:0}
+.bible-controls select,.bible-controls button{width:100%;min-height:46px}
+.bible-controls select{background:#fffdf9;color:var(--ink)}
+.reader-pager{display:flex;justify-content:space-between;gap:12px;margin:18px 0}
+.reader-pager button{background:#fff;border:1px solid #d8c9ad;border-radius:8px;padding:10px 16px;color:var(--navy);font-weight:700}
+.reader-pager button:hover:not(:disabled){background:var(--gold-light)}
+.reader-pager button:disabled{opacity:.4;cursor:not-allowed}
+#bible-content h2{font:normal 2.3rem Georgia,serif;color:var(--navy);margin:0 0 20px}
+#bible-content{min-height:210px}
+#bible-content p{max-width:76ch}
+.reader-external{display:inline-block;background:var(--gold-light);color:#654819;border-radius:8px;padding:12px 16px;font-weight:700}
+.story-content .primary-button{margin-top:9px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d5ad65;outline-offset:3px}
+@media(max-width:800px){.bible-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-bar{gap:15px}}
+@media(max-width:560px){.nav-bar{flex-direction:column;align-items:flex-start;padding:14px 0;gap:9px}.nav-bar nav{flex-wrap:wrap;gap:8px 19px}.nav-bar nav a{font-size:.88rem}.bible-controls{grid-template-columns:1fr;padding:15px}.reader-pager button{font-size:.85rem;padding:9px}.reader-heading{padding:38px 0}.story-nav{gap:15px}}
