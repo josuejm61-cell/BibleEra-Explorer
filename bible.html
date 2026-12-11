@@ -11,7 +11,7 @@
   <script src="bible.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#bible-content">Skip to Bible text</a>
+  <a class="skip-link" href="#reader">Skip to Bible reader</a>
   <header class="site-header">
     <div class="container nav-bar">
       <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">✦</span> BibleEra<span> Explorer</span></a>
@@ -23,11 +23,29 @@
     </div>
   </header>
   <main>
-    <section class="reader-heading">
-      <div class="container"><p class="eyebrow">BIBLEERA EXPLORER</p><h1>Read the Bible</h1>
-      <p>Choose a book, chapter, and translation. English chapters load online; Reina-Valera 1960 opens on Bible Gateway.</p></div>
+    <section class="hero reader-hero">
+      <div class="container hero-content">
+        <p class="eyebrow">BIBLEERA EXPLORER · SCRIPTURE READER</p>
+        <h1>Read the Bible.<br><em>One chapter at a time.</em></h1>
+        <p class="hero-description">Explore Scripture in a simple reading space. Pick a book and chapter, choose a translation, and read along at your own pace.</p>
+        <a class="primary-button" href="#reader">Start reading <span aria-hidden="true">→</span></a>
+        <div class="hero-stats" aria-label="Bible reader highlights">
+          <div><strong>66</strong><span>Books to explore</span></div>
+          <div><strong>2</strong><span>English translations</span></div>
+          <div><strong>1</strong><span>Spanish reading option</span></div>
+        </div>
+      </div>
+      <div class="hero-decoration" aria-hidden="true"><div class="halo"></div><span>✧</span></div>
     </section>
-    <section class="container bible-reader" aria-label="Bible reading controls">
+
+    <section id="reader" class="reader-section section-pad">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow dark">THE BIBLE READER</p>
+          <h2>Choose your passage</h2>
+          <p>Select a translation, book, and chapter below. English passages load here; Reina-Valera 1960 opens through Bible Gateway.</p>
+        </div>
+        <div class="bible-reader" aria-label="Bible reading controls">
       <div class="bible-controls">
         <label>Translation
           <select id="translation">
@@ -52,8 +70,10 @@
         <p>Select a book and chapter, then choose Read chapter.</p>
       </section>
       <p class="story-tip">English chapters are fetched from bible-api.com and need an internet connection. Reina-Valera 1960 opens on Bible Gateway.</p>
+        </div>
+      </div>
     </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span class="logo">✦ BibleEra<span> Explorer</span></span><span>Journey Through Biblical History</span><span>Student capstone project</span></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span class="logo">✦ BibleEra<span> Explorer</span></span><span>Built to explore, learn, and connect.</span><span>Student capstone project</span></div></footer>
 </body>
 </html>
