@@ -1,6 +1,6 @@
 # BibleEra Explorer
 
-Interactive, beginner-friendly Bible timeline with 12 curated events, Old/New Testament filters, text search, event details, and consistent story pages.
+Interactive, beginner-friendly Bible timeline with 141 curated events, Old/New Testament filters, text search, event details, and consistent story pages.
 
 ## Website pages
 - `index.html`: Homepage and interactive Bible timeline
@@ -15,3 +15,6 @@ Open `index.html` using VS Code Live Server. Test search, testament filters, eve
 
 ## Project
 Built with HTML, CSS, and JavaScript as a CMPA senior capstone. Events follow a broad biblical narrative order; dates are deliberately not assigned.
+
+## Expanded timeline
+The timeline contains 141 selected events, from Genesis to Revelation. Events use a broad biblical narrative sequence rather than exact historical dates; the Gospels and some prophetic books overlap in their events. The collection is not an exhaustive inventory of every event or verse in the Bible. Search by event, person, period, or Scripture reference. New events use concise introductory descriptions and Scripture references.
