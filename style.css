@@ -104,3 +104,17 @@
 button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d5ad65;outline-offset:3px}
 @media(max-width:800px){.bible-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.nav-bar{gap:15px}}
 @media(max-width:560px){.nav-bar{flex-direction:column;align-items:flex-start;padding:14px 0;gap:9px}.nav-bar nav{flex-wrap:wrap;gap:8px 19px}.nav-bar nav a{font-size:.88rem}.bible-controls{grid-template-columns:1fr;padding:15px}.reader-pager button{font-size:.85rem;padding:9px}.reader-heading{padding:38px 0}.story-nav{gap:15px}}
+
+/* Bible reader — match homepage hero, content width, and card styling */
+.reader-hero{padding:102px 0 91px}
+.reader-section{background:var(--cream)}
+.reader-section .section-intro{max-width:690px}
+.reader-section .bible-reader{width:min(900px,100%);max-width:900px;margin:0 auto;padding:0}
+.reader-section .bible-controls{margin:0;border-radius:12px;box-shadow:var(--shadow);border:1px solid var(--border)}
+.reader-section #bible-content{background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);border-radius:12px;padding:30px;line-height:1.9}
+.reader-section .reader-pager{margin:20px 0}
+.reader-section .story-tip{text-align:center;margin:18px auto 0;max-width:700px}
+.reader-section #readButton{background:var(--gold);color:var(--navy);font-weight:700;border:none;border-radius:7px}
+.reader-section #readButton:hover{background:#efc985}
+@media(max-width:800px){.reader-hero{padding:78px 0}}
+@media(max-width:560px){.reader-hero{padding:64px 0}.reader-section #bible-content{padding:20px}.reader-section .bible-controls{padding:16px}}
